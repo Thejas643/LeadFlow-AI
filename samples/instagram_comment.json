@@ -1,0 +1,15 @@
+{
+  "event_id": "ig_comment_1002",
+  "event_type": "instagram_comment",
+  "timestamp": "2026-11-21T08:05:00Z",
+  "sender": {
+    "id": "ig_17890002",
+    "name": "Amit",
+    "username": "amit.builds"
+  },
+  "comment": {
+    "id": "c_1002",
+    "media_id": "post_88",
+    "text": "Bhai clinic ke liye website banwana hai, Bangalore. DM price?"
+  }
+}

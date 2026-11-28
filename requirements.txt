@@ -1,0 +1,25 @@
+# Web API
+fastapi>=0.115.6
+uvicorn[standard]>=0.34.0
+python-dotenv>=1.0.1
+pydantic>=2.10.0
+pydantic-settings>=2.7.0
+email-validator>=2.2.0
+
+# LLM provider. Capture works without calling this package.
+openai>=1.58.0
+
+# CRM persistence (wired in the database phase)
+SQLAlchemy>=2.0.36
+
+# Dashboard
+streamlit>=1.41.0
+pandas>=2.2.3
+
+# Evaluation
+scikit-learn>=1.6.0
+matplotlib>=3.10.0
+
+# Tests
+pytest>=8.3.4
+httpx>=0.28.0

@@ -1,0 +1,14 @@
+{
+  "event_id": "ig_dm_1001",
+  "event_type": "instagram_dm",
+  "timestamp": "2026-11-20T09:15:00Z",
+  "sender": {
+    "id": "ig_17890001",
+    "name": "Priya Nair",
+    "username": "priya.brightsmile"
+  },
+  "message": {
+    "mid": "mid.1001",
+    "text": "Hi, I'm Priya from BrightSmile Dental in Indiranagar. We need a new website and Instagram ads. Budget around 80k and we want to start this month."
+  }
+}
